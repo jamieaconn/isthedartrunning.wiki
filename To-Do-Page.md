@@ -1,0 +1,3 @@
+- background refresh every 5 minutes
+- emails? texts?
+- 
